@@ -1,0 +1,80 @@
+{
+  "rows": 5097237,
+  "zones": 121,
+  "hot_zone": 14,
+  "hot_zone_rows": 1862328,
+  "hot_zone_share_pct": 36.54,
+  "median_other_zone_rows": 26927.5,
+  "hot_over_median_other": 69.2,
+  "salt": 16,
+  "rows_per_partition": {
+    "non_empty_partitions": 87,
+    "max": 1862328,
+    "median": 27066
+  },
+  "groupby_equal": true,
+  "groupby_naive": {
+    "label": "addim 4 - groupBy naive",
+    "median_s": 1.2603980839999167,
+    "runs_s": [
+      1.4575854079998862,
+      1.2239407509996454,
+      1.2603980839999167
+    ]
+  },
+  "groupby_naive_tasks": {
+    "stage_id": 32,
+    "tasks": 200,
+    "max_ms": 24,
+    "median_ms": 6.0,
+    "p90_ms": 11,
+    "total_ms": 1431,
+    "max_over_median": 4.0
+  },
+  "groupby_salted": {
+    "label": "addim 4 - groupBy salting",
+    "median_s": 2.9662213890001112,
+    "runs_s": [
+      3.407611113999792,
+      2.9662213890001112,
+      2.860252201000094
+    ]
+  },
+  "top3_equal": true,
+  "top3_naive": {
+    "label": "addim 4 - top3 naive (skew)",
+    "median_s": 6.308644547999847,
+    "runs_s": [
+      6.303849538000122,
+      6.308644547999847,
+      6.638660835999872
+    ]
+  },
+  "top3_naive_tasks": {
+    "stage_id": 66,
+    "tasks": 200,
+    "max_ms": 1518,
+    "median_ms": 4.0,
+    "p90_ms": 46,
+    "total_ms": 5126,
+    "max_over_median": 379.5
+  },
+  "top3_salted": {
+    "label": "addim 4 - top3 salting",
+    "median_s": 8.804136305000156,
+    "runs_s": [
+      8.804136305000156,
+      9.015273709999747,
+      8.452303236000262
+    ]
+  },
+  "top3_salted_tasks": {
+    "stage_id": 81,
+    "tasks": 200,
+    "max_ms": 44,
+    "median_ms": 4.0,
+    "p90_ms": 9,
+    "total_ms": 1096,
+    "max_over_median": 11.0
+  }
+}
