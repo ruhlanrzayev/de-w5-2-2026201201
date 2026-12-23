@@ -1,0 +1,54 @@
+{
+  "spark_startup_s": 9.13,
+  "write_naive_s": 16.89,
+  "naive": {
+    "day_folders": 84,
+    "parquet_files": 84,
+    "size_mb": 72.6
+  },
+  "write_compact_s": 13.19,
+  "compact": {
+    "day_folders": 84,
+    "parquet_files": 84,
+    "size_mb": 72.6
+  },
+  "pruning_in_plan": true,
+  "one_day_rows": 59322,
+  "pruning": {
+    "label": "addim 6 - bir gun (pruning)",
+    "median_s": 0.8325385180000922,
+    "runs_s": [
+      1.4038113900001008,
+      0.8106531899998117,
+      0.8325385180000922
+    ]
+  },
+  "full_scan": {
+    "label": "addim 6 - butun lake (pruning yox)",
+    "median_s": 1.2804368990000512,
+    "runs_s": [
+      1.3521450650000588,
+      1.2804368990000512,
+      0.77481970000008
+    ]
+  },
+  "spark_query": {
+    "label": "addim 6 - Spark sorgusu",
+    "median_s": 1.4788068099996963,
+    "runs_s": [
+      1.4788068099996963,
+      1.39967833899982,
+      1.5978279539999676
+    ]
+  },
+  "duckdb_query": {
+    "median_s": 0.23252112099999067,
+    "runs_s": [
+      0.2255310760001521,
+      0.23252112099999067,
+      0.23521639000000505
+    ]
+  },
+  "duckdb_same_result": true,
+  "result_rows": 1008
+}
