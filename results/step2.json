@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "rows": 5107331,
+    "negative_fare": 10080,
+    "zero_fare": 0,
+    "zero_distance": 14,
+    "null_fare": 0,
+    "null_distance": 0,
+    "null_zone": 0,
+    "distinct_trip_id": 5107331,
+    "payment_not_normalized": 1275338
+  },
+  "raw_payment_values": {
+    "'cash'": 1276886,
+    "'app'": 1279101,
+    "'card'": 1276006,
+    "'CARD '": 1275338
+  },
+  "normalized_payment_values": {
+    "cash": 1274348,
+    "app": 1276554,
+    "card": 2546335
+  },
+  "cleaned_rows": 5097237,
+  "removed_rows": 10094,
+  "removed_pct": 0.1976
+}
