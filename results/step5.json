@@ -1,0 +1,70 @@
+{
+  "aqe": "disabled",
+  "shuffle_partitions": {
+    "200": {
+      "time": {
+        "label": "addim 5 - shuffle.partitions=200",
+        "median_s": 3.3424129600002743,
+        "runs_s": [
+          3.9375585139996474,
+          3.3424129600002743,
+          2.9599084410001524
+        ]
+      },
+      "tasks": {
+        "stage_id": 29,
+        "tasks": 200,
+        "max_ms": 41,
+        "median_ms": 10.0,
+        "p90_ms": 17,
+        "total_ms": 2145,
+        "max_over_median": 4.1
+      }
+    },
+    "8": {
+      "time": {
+        "label": "addim 5 - shuffle.partitions=8",
+        "median_s": 1.5677206600003046,
+        "runs_s": [
+          1.5677206600003046,
+          1.4035540190002394,
+          1.8367129029998068
+        ]
+      },
+      "tasks": {
+        "stage_id": 59,
+        "tasks": 8,
+        "max_ms": 12,
+        "median_ms": 7.5,
+        "p90_ms": 12,
+        "total_ms": 66,
+        "max_over_median": 1.6
+      }
+    }
+  },
+  "no_cache": {
+    "label": "addim 5 - cache-siz (2 aqreqasiya)",
+    "median_s": 4.514695658000164,
+    "runs_s": [
+      4.730248816999847,
+      4.405652741999802,
+      4.514695658000164
+    ]
+  },
+  "with_cache": {
+    "label": "addim 5 - cache ile (2 aqreqasiya)",
+    "median_s": 10.28577992999999,
+    "runs_s": [
+      10.207399922999684,
+      10.509182610999687,
+      10.28577992999999
+    ]
+  },
+  "cache_storage": [
+    {
+      "memory_mb": 156.3,
+      "disk_mb": 0.0,
+      "partitions": 3
+    }
+  ]
+}
