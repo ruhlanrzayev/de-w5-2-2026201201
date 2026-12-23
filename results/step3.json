@@ -1,0 +1,65 @@
+{
+  "cleaned_rows": 5097237,
+  "joined_rows": 5097237,
+  "result_rows": 1008,
+  "dataframe_equals_sql": true,
+  "smj_equals_broadcast": true,
+  "broadcast_in_plan": true,
+  "broadcast_in_sql_plan": true,
+  "smj_in_plan": true,
+  "time_broadcast": {
+    "label": "addim 3 - broadcast join",
+    "median_s": 2.5128682150002533,
+    "runs_s": [
+      2.5128682150002533,
+      2.3979308379998656,
+      2.5820335339999474
+    ]
+  },
+  "time_smj": {
+    "label": "addim 3 - broadcast-siz (SortMergeJoin)",
+    "median_s": 6.173912563000158,
+    "runs_s": [
+      6.490324041999884,
+      6.173912563000158,
+      5.8500413649999246
+    ]
+  },
+  "first_rows": [
+    [
+      "rayon_1",
+      "2026-01-01",
+      3089,
+      20284.75,
+      5.049
+    ],
+    [
+      "rayon_1",
+      "2026-01-02",
+      3054,
+      19800.41,
+      4.971
+    ],
+    [
+      "rayon_1",
+      "2026-01-03",
+      3135,
+      20123.1,
+      4.882
+    ],
+    [
+      "rayon_1",
+      "2026-01-04",
+      3001,
+      19608.77,
+      5.027
+    ],
+    [
+      "rayon_1",
+      "2026-01-05",
+      3060,
+      19788.65,
+      4.954
+    ]
+  ]
+}
