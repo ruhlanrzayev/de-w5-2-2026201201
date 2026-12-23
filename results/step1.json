@@ -1,0 +1,13 @@
+{
+  "app_name": "w5_2026201201",
+  "master": "local[*]",
+  "spark_version": "4.3.0",
+  "cpu_cores": 2,
+  "ram_gb": 7.8,
+  "trips_rows": 5107331,
+  "trips_partitions": 3,
+  "zones_rows": 121,
+  "schema": "root\n |-- trip_id: long (nullable = true)\n |-- pickup_ts: timestamp_ntz (nullable = true)\n |-- pickup_zone: long (nullable = true)\n |-- distance_km: double (nullable = true)\n |-- fare: double (nullable = true)\n |-- payment: string (nullable = true)\n\n",
+  "default_parallelism": 2,
+  "shuffle_partitions_default": "200"
+}
